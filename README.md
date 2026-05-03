@@ -4,6 +4,8 @@
 
 This project reproduces the Sun 3/60 computer from available schematics such as https://www.sun3arc.org/schematics/3_60/index.phtml
 
+See the "making of" at https://www.youtube.com/watch?v=Wpl1q2uuks4 courtesy of CHM and VCF!
+
 At the moment:
 - only implementing the min required 4mb of RAM
 - left out the SCSI and Video sections
